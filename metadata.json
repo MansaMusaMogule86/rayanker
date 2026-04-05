@@ -1,0 +1,8 @@
+{
+  "name": "Rayaan Ker Editorial",
+  "description": "A cinematic, magazine-style fashion editorial profile for elite models, featuring AI-powered portfolio interactions and cinematic visual storytelling.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
